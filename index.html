@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuril Maulidiya Kaisya Wahyudi (Lidiya) — Portofolio Kreatif & Estetik</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Quicksand & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FFFDF9',
+                        blush: '#FCE7F3',
+                        blushDark: '#FBCFE8',
+                        sage: '#E2ECE9',
+                        sageDark: '#CBDAD5',
+                        lavender: '#EDE9FE',
+                        butter: '#FEF3C7',
+                        charcoal: '#4A4453',
+                        mutedText: '#7A7285',
+                    },
+                    fontFamily: {
+                        sans: ['Quicksand', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    animation: {
+                        'float-slow': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 7s ease-in-out 2s infinite',
+                        'twinkle': 'twinkle 3s ease-in-out infinite',
+                        'wiggle': 'wiggle 2s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-14px)' },
+                        },
+                        twinkle: {
+                            '0%, 100%': { opacity: '0.4', transform: 'scale(0.9)' },
+                            '50%': { opacity: '1', transform: 'scale(1.15)' },
+                        },
+                        wiggle: {
+                            '0%, 100%': { transform: 'rotate(-3deg)' },
+                            '50%': { transform: 'rotate(3deg)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-blush selection:text-charcoal relative overflow-x-hidden">
+
+    <!-- Elemen Dekoratif Mengambang (Latar Belakang) -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <!-- Blur Orbs Pastel -->
+        <div class="absolute -top-24 -left-24 w-80 h-80 bg-blush/60 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-24 w-96 h-96 bg-sage/70 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-24 left-1/4 w-80 h-80 bg-lavender/60 rounded-full blur-3xl"></div>
+
+        <!-- SVG Sparkles & Awan Cute -->
+        <svg class="absolute top-28 left-[12%] w-8 h-8 text-pink-300 animate-twinkle" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+        </svg>
+        <svg class="absolute top-44 right-[15%] w-6 h-6 text-emerald-300 animate-twinkle" style="animation-delay: 1.2s;" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+        </svg>
+        <svg class="absolute bottom-32 left-[8%] w-10 h-10 text-amber-200 animate-float-slow" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+        </svg>
+        <!-- Awan Minimalis -->
+        <svg class="absolute top-[60%] right-[8%] w-20 h-12 text-white/90 drop-shadow-sm animate-float-delayed" viewBox="0 0 64 38" fill="currentColor">
+            <path d="M18 38H48C56.8366 38 64 30.8366 64 22C64 13.7157 57.7056 6.90015 49.6443 6.08531C46.4694 2.36123 41.7478 0 36.5 0C27.9718 0 20.9037 6.23718 19.6873 14.3863C19.1342 14.1376 18.523 14 17.88 14C15.1848 14 13 16.1848 13 18.88C13 19.1463 13.0213 19.4076 13.0623 19.6625C5.76621 20.4368 0 26.6033 0 34.1C0 36.2539 1.74609 38 3.9 38H18Z"/>
+        </svg>
+    </div>
+
+    <!-- 1. Navigasi Minimalis Sticky dengan Efek Glassmorphism -->
+    <header class="sticky top-4 z-40 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+        <nav class="bg-white/75 backdrop-blur-md border border-white/80 shadow-[0_8px_30px_rgb(74,68,83,0.04)] rounded-full px-5 py-3 flex items-center justify-between transition-all">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <span class="w-8 h-8 rounded-full bg-blush flex items-center justify-center text-charcoal font-serif font-bold text-lg group-hover:scale-110 transition-transform">
+                    l.
+                </span>
+                <span class="font-serif font-bold text-lg tracking-tight text-charcoal">lidiya<span class="text-pink-400">.</span></span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <ul class="hidden md:flex items-center gap-8 text-sm font-semibold text-mutedText">
+                <li><a href="#beranda" class="hover:text-charcoal transition-colors">Beranda</a></li>
+                <li><a href="#tentang" class="hover:text-charcoal transition-colors">Tentang Saya</a></li>
+                <li><a href="#proyek" class="hover:text-charcoal transition-colors">Karya Pilihan</a></li>
+                <li><a href="#kontak" class="hover:text-charcoal transition-colors">Kontak</a></li>
+            </ul>
+
+            <!-- Tombol CTA Kecil & Hamburger Mobile -->
+            <div class="flex items-center gap-3">
+                <a href="#kontak" class="hidden sm:inline-flex items-center gap-1.5 bg-blush hover:bg-blushDark text-charcoal text-xs font-bold px-4 py-2.5 rounded-full transition-all hover:shadow-sm active:scale-95">
+                    <span>Sapa Aku</span>
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-pink-500"></i>
+                </a>
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-full bg-sage/50 hover:bg-sage text-charcoal transition-colors">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden mt-2 bg-white/90 backdrop-blur-md border border-white rounded-3xl p-4 shadow-lg text-center space-y-3">
+            <a href="#beranda" class="block py-2 text-sm font-semibold text-charcoal hover:bg-blush/40 rounded-2xl">Beranda</a>
+            <a href="#tentang" class="block py-2 text-sm font-semibold text-charcoal hover:bg-blush/40 rounded-2xl">Tentang Saya</a>
+            <a href="#proyek" class="block py-2 text-sm font-semibold text-charcoal hover:bg-blush/40 rounded-2xl">Karya Pilihan</a>
+            <a href="#kontak" class="block py-2 text-sm font-semibold text-charcoal hover:bg-blush/40 rounded-2xl">Kontak</a>
+        </div>
+    </header>
+
+    <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-24 sm:space-y-32 pb-24">
+
+        <!-- 2. Hero Section dengan Bingkai Foto Profil -->
+        <section id="beranda" class="pt-12 sm:pt-20 flex flex-col-reverse md:flex-row items-center justify-between gap-10 md:gap-12">
+            <!-- Teks Sapaan -->
+            <div class="flex-1 text-center md:text-left space-y-6">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sage/70 border border-white text-xs font-bold text-charcoal shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span>Tersedia untuk proyek kreatif & kolaborasi</span>
+                </div>
+
+                <div class="space-y-2">
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-charcoal">
+                        Halo, aku <span class="italic text-pink-400 underline decoration-wavy decoration-blushDark underline-offset-8">Lidiya</span>! 🌷
+                    </h1>
+                    <p class="text-sm sm:text-base font-bold tracking-wide text-pink-400/90 pt-1">
+                        Nuril Maulidiya Kaisya Wahyudi
+                    </p>
+                </div>
+
+                <p class="text-base sm:text-lg text-mutedText leading-relaxed max-w-xl mx-auto md:mx-0 font-medium">
+                    Seorang <strong class="text-charcoal font-semibold">Graphic Designer & Aesthetic Photographer</strong> yang gemar meracik karya visual yang hangat, manis, penuh cerita, dan memanjakan mata lewat komposisi warna lembut.
+                </p>
+
+                <!-- Tombol CTA Membulat -->
+                <div class="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2">
+                    <a href="#proyek" class="inline-flex items-center gap-2 bg-charcoal text-cream hover:bg-charcoal/90 font-semibold text-sm px-7 py-3.5 rounded-full shadow-md hover:shadow-lg transition-all hover:-translate-y-0.5 active:scale-95">
+                        <span>Lihat Karya Pilihan</span>
+                        <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#kontak" class="inline-flex items-center gap-2 bg-white hover:bg-blush/50 text-charcoal border border-blushDark font-semibold text-sm px-7 py-3.5 rounded-full transition-all hover:-translate-y-0.5 active:scale-95">
+                        <span>Kontak Aku</span>
+                        <span>✨</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bingkai Foto Profil Pastel Estetik -->
+            <div class="relative flex-shrink-0 animate-float-slow group">
+                <!-- Lingkaran Bingkai Pastel -->
+                <div class="w-64 h-64 sm:w-72 sm:h-72 rounded-full bg-gradient-to-tr from-blush via-lavender to-sage p-3 shadow-[0_20px_50px_rgba(252,231,243,0.95)]">
+                    <div class="w-full h-full rounded-full bg-cream overflow-hidden border-4 border-white relative">
+                        <!-- Gambar Profil Utama dengan fallback otomatis jika dibuka terpisah -->
+                        <img 
+                            id="profile-photo" 
+                            src="profile-photo.png" 
+                            alt="Nuril Maulidiya Kaisya Wahyudi (Lidiya)" 
+                            class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                            onerror="this.onerror=null; this.src='https://placehold.co/400x400/FCE7F3/4A4453?text=Lidiya+%F0%9F%8C%B7';"
+                        >
+                        
+                        <!-- Overlay Tombol Ganti Foto Lokal -->
+                        <label for="profile-upload" title="Ganti / Unggah Foto Profil" class="absolute inset-0 bg-charcoal/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white cursor-pointer backdrop-blur-[2px]">
+                            <span class="w-10 h-10 rounded-full bg-white/90 text-charcoal flex items-center justify-center shadow-md mb-1.5">
+                                <i data-lucide="camera" class="w-5 h-5 text-pink-500"></i>
+                            </span>
+                            <span class="text-xs font-bold bg-charcoal/70 px-3 py-1 rounded-full">Ganti Foto</span>
+                        </label>
+                        <input type="file" id="profile-upload" accept="image/*" class="hidden">
+                    </div>
+                </div>
+
+                <!-- Badge Mengambang di Dekat Foto Profil -->
+                <div class="absolute -bottom-2 -left-3 bg-white/95 backdrop-blur-sm border border-blush px-4 py-2 rounded-2xl shadow-md flex items-center gap-2 animate-wiggle">
+                    <span class="text-lg">📸</span>
+                    <div class="text-left">
+                        <p class="text-[11px] font-bold text-mutedText leading-none">Fokus Utama</p>
+                        <p class="text-xs font-bold text-charcoal">Desain Grafis & Foto</p>
+                    </div>
+                </div>
+
+                <!-- Tombol Cepat Ganti Foto di Sudut Kanan Atas -->
+                <label for="profile-upload" class="absolute top-2 -right-2 bg-butter hover:bg-amber-200 border-2 border-white px-3.5 py-1.5 rounded-full shadow-sm text-xs font-bold text-charcoal cursor-pointer flex items-center gap-1.5 transition-transform hover:scale-105">
+                    <i data-lucide="image-plus" class="w-3.5 h-3.5 text-amber-700"></i>
+                    <span>Pilih Foto</span>
+                </label>
+            </div>
+        </section>
+
+        <!-- 3. Bagian Tentang Saya (1 Kolom Terpusat & Bersih) -->
+        <section id="tentang" class="scroll-mt-28 space-y-10">
+            <div class="text-center space-y-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-pink-400">Tentang Saya</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">Cerita Singkat & Keahlian</h2>
+            </div>
+
+            <!-- Tata Letak 1 Kolom Terpusat -->
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white/85 backdrop-blur-sm border border-white rounded-[2rem] p-7 sm:p-10 shadow-[0_10px_30px_rgba(74,68,83,0.04)] space-y-7">
+                    <div class="space-y-4 text-center sm:text-left">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage/70 text-xs font-bold text-charcoal">
+                            <span>🌷 Kenalan Lebih Dekat</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-charcoal leading-snug">
+                            Menciptakan visual dengan hati dan sentuhan kehangatan.
+                        </h3>
+                        <p class="text-mutedText leading-relaxed text-sm sm:text-base">
+                            Hai! Nama lengkapku <strong class="text-charcoal font-semibold">Nuril Maulidiya Kaisya Wahyudi</strong>, biasa dipanggil <strong class="text-charcoal font-semibold">Lidiya</strong>. Aku seorang desainer grafis dan fotografer yang percaya bahwa setiap poster, identitas visual, dan jepretan kamera mampu menyimpan emosi serta menghadirkan senyum hangat bagi siapa saja yang melihatnya.
+                        </p>
+                        <p class="text-mutedText leading-relaxed text-sm sm:text-base">
+                            Melalui perpaduan komposisi yang bersih, tipografi lembut, dan pencahayaan alami, aku senang membantu brand maupun personal mengabadikan cerita mereka menjadi karya yang berkesan.
+                        </p>
+                    </div>
+
+                    <!-- Kotak Keahlian & Tools Utama (Grid 2x2 - 4 Item) -->
+                    <div class="bg-cream/90 border border-blush/60 rounded-2xl p-5 sm:p-6 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <p class="text-xs font-bold uppercase tracking-wider text-charcoal">✨ Keahlian & Tools Utama</p>
+                            <span class="text-[11px] font-semibold text-mutedText">Desain Grafis & Photography</span>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <div class="px-4 py-3.5 rounded-2xl bg-white border border-blush text-charcoal flex items-center gap-3.5 shadow-2xs hover:shadow-xs transition-shadow">
+                                <span class="w-10 h-10 rounded-xl bg-blush/60 flex items-center justify-center text-lg flex-shrink-0">🎨</span>
+                                <div class="min-w-0">
+                                    <p class="text-xs sm:text-sm font-bold text-charcoal truncate">Adobe Illustrator</p>
+                                    <p class="text-[11px] font-medium text-mutedText truncate">Ilustrasi & Grafis Vektor</p>
+                                </div>
+                            </div>
+                            <div class="px-4 py-3.5 rounded-2xl bg-white border border-lavender text-charcoal flex items-center gap-3.5 shadow-2xs hover:shadow-xs transition-shadow">
+                                <span class="w-10 h-10 rounded-xl bg-lavender/70 flex items-center justify-center text-lg flex-shrink-0">✨</span>
+                                <div class="min-w-0">
+                                    <p class="text-xs sm:text-sm font-bold text-charcoal truncate">Figma</p>
+                                    <p class="text-[11px] font-medium text-mutedText truncate">Tata Letak & Desain Digital</p>
+                                </div>
+                            </div>
+                            <div class="px-4 py-3.5 rounded-2xl bg-white border border-sageDark text-charcoal flex items-center gap-3.5 shadow-2xs hover:shadow-xs transition-shadow">
+                                <span class="w-10 h-10 rounded-xl bg-sage/70 flex items-center justify-center text-lg flex-shrink-0">🌷</span>
+                                <div class="min-w-0">
+                                    <p class="text-xs sm:text-sm font-bold text-charcoal truncate">Branding & Logo</p>
+                                    <p class="text-[11px] font-medium text-mutedText truncate">Identitas Visual Karakteristik</p>
+                                </div>
+                            </div>
+                            <div class="px-4 py-3.5 rounded-2xl bg-white border border-amber-200 text-charcoal flex items-center gap-3.5 shadow-2xs hover:shadow-xs transition-shadow">
+                                <span class="w-10 h-10 rounded-xl bg-butter/80 flex items-center justify-center text-lg flex-shrink-0">📸</span>
+                                <div class="min-w-0">
+                                    <p class="text-xs sm:text-sm font-bold text-charcoal truncate">Portrait Photography</p>
+                                    <p class="text-[11px] font-medium text-mutedText truncate">Fotografi Potret Estetik</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Galeri Karya Pilihan (3 Karya Utama) -->
+        <section id="proyek" class="scroll-mt-28 space-y-8">
+            <div class="text-center space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-pink-400">Galeri Proyek</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">3 Karya Pilihan Terbaru</h2>
+                <p class="text-sm sm:text-base text-mutedText max-w-lg mx-auto">
+                    Klik salah satu kartu di bawah ini untuk melihat cerita dan detail di balik pembuatannya! 💌
+                </p>
+
+                <!-- Tombol Filter Kategori -->
+                <div id="project-filters" class="pt-3 flex flex-wrap items-center justify-center gap-2">
+                    <button data-filter="Semua" class="filter-btn active px-4 py-2 rounded-full text-xs font-bold bg-charcoal text-cream shadow-xs transition-all cursor-pointer">
+                        ✨ Semua (3)
+                    </button>
+                    <button data-filter="Desain Grafis" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white/80 hover:bg-blush text-charcoal border border-blushDark/50 transition-all cursor-pointer">
+                        🎨 Desain Grafis
+                    </button>
+                    <button data-filter="Photography" class="filter-btn px-4 py-2 rounded-full text-xs font-bold bg-white/80 hover:bg-sage text-charcoal border border-blushDark/50 transition-all cursor-pointer">
+                        📸 Photography
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid Kartu Minimalis 3 Kolom Proporsional -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 3 kartu proyek akan dirender lewat JavaScript -->
+            </div>
+        </section>
+
+        <!-- 5. Bagian Kontak -->
+        <section id="kontak" class="scroll-mt-28">
+            <div class="bg-gradient-to-br from-blush/70 via-white to-sage/70 border border-white rounded-[2.5rem] p-7 sm:p-12 shadow-[0_15px_40px_rgba(74,68,83,0.05)]">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Info Ajakan & Tautan Sosial -->
+                    <div class="lg:col-span-5 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white text-xs font-bold text-charcoal shadow-sm">
+                            <span>💌 Mari Terhubung</span>
+                        </div>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-charcoal leading-tight">
+                            Punya ide seru untuk dibuat bersama?
+                        </h2>
+                        <p class="text-sm sm:text-base text-mutedText leading-relaxed">
+                            Jangan ragu untuk mengirim pesan atau sekadar menyapa! Aku selalu senang berdiskusi seputar desain grafis, sesi portrait photography estetik, atau kolaborasi kreatif.
+                        </p>
+
+                        <!-- Kontak & Media Sosial -->
+                        <div class="pt-2 space-y-3">
+                            <p class="text-xs font-bold uppercase tracking-wider text-mutedText">Kontak & temukan aku di:</p>
+                            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+                                <a href="mailto:nurilmaulidiyakaisyawahyudi@gmail.com" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-white hover:bg-blush text-charcoal text-xs font-bold shadow-sm transition-all hover:-translate-y-0.5">
+                                    <i data-lucide="mail" class="w-4 h-4 text-pink-500"></i>
+                                    <span>nurilmaulidiyakaisyawahyudi@gmail.com</span>
+                                </a>
+                                <a href="https://wa.me/6282331520690" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-white hover:bg-sage text-charcoal text-xs font-bold shadow-sm transition-all hover:-translate-y-0.5">
+                                    <i data-lucide="message-circle" class="w-4 h-4 text-green-600"></i>
+                                    <span>WhatsApp: 082331520690</span>
+                                </a>
+                                <a href="https://instagram.com/nmldyyasya_" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-white hover:bg-blush text-charcoal text-xs font-bold shadow-sm transition-all hover:-translate-y-0.5">
+                                    <i data-lucide="instagram" class="w-4 h-4 text-pink-500"></i>
+                                    <span>Instagram: @nmldyyasya_</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulir Pesan Interaktif -->
+                    <div class="lg:col-span-7 bg-white/90 backdrop-blur-md rounded-3xl p-6 sm:p-8 border border-white shadow-sm">
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="sender-name" class="block text-xs font-bold text-charcoal mb-1.5 ml-1">Nama Kamu ✨</label>
+                                    <input type="text" id="sender-name" required placeholder="Misal: Clara" class="w-full px-4 py-3 rounded-2xl bg-cream border border-blushDark/60 text-sm text-charcoal placeholder:text-mutedText/60 focus:outline-none focus:ring-2 focus:ring-pink-300 transition-all">
+                                </div>
+                                <div>
+                                    <label for="sender-email" class="block text-xs font-bold text-charcoal mb-1.5 ml-1">Alamat Email 📬</label>
+                                    <input type="email" id="sender-email" required placeholder="clara@email.com" class="w-full px-4 py-3 rounded-2xl bg-cream border border-blushDark/60 text-sm text-charcoal placeholder:text-mutedText/60 focus:outline-none focus:ring-2 focus:ring-pink-300 transition-all">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="sender-topic" class="block text-xs font-bold text-charcoal mb-1.5 ml-1">Topik Obrolan 🌷</label>
+                                <select id="sender-topic" class="w-full px-4 py-3 rounded-2xl bg-cream border border-blushDark/60 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-pink-300 transition-all">
+                                    <option value="Desain Grafis & Branding">🎨 Desain Grafis & Branding</option>
+                                    <option value="Portrait Photography Estetik">📸 Portrait Photography Estetik</option>
+                                    <option value="Kolaborasi Kreatif">🤝 Kolaborasi Kreatif</option>
+                                    <option value="Sekadar Menyapa">👋 Sekadar Menyapa!</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="sender-message" class="block text-xs font-bold text-charcoal mb-1.5 ml-1">Pesan Manis Kamu 💭</label>
+                                <textarea id="sender-message" rows="3" required placeholder="Ceritakan sedikit tentang ide atau proyekmu di sini..." class="w-full px-4 py-3 rounded-2xl bg-cream border border-blushDark/60 text-sm text-charcoal placeholder:text-mutedText/60 focus:outline-none focus:ring-2 focus:ring-pink-300 transition-all resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-full bg-charcoal hover:bg-charcoal/90 text-cream font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 active:scale-[0.98]">
+                                <span>Kirim Pesan Sekarang</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Minimalis -->
+    <footer class="relative z-10 text-center py-8 px-4 border-t border-blush/60 bg-white/40 backdrop-blur-sm">
+        <p class="text-xs sm:text-sm font-medium text-mutedText">
+            Dibuat dengan 💖, estetika pastel, dan cinta pada karya visual oleh <span class="font-bold text-charcoal">Nuril Maulidiya Kaisya Wahyudi (Lidiya)</span> © 2026
+        </p>
+    </footer>
+
+    <!-- Modal Pop-up Interaktif Detail Proyek -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal/40 backdrop-blur-sm transition-opacity">
+        <div class="bg-cream border-2 border-white rounded-[2rem] max-w-lg max-h-[90vh] w-full overflow-y-auto overflow-x-hidden shadow-2xl transform transition-all scale-95 opacity-0" id="modal-card">
+            <!-- Banner Ilustrasi Modal -->
+            <div id="modal-banner" class="h-48 sm:h-56 w-full flex items-center justify-center relative p-6">
+                <button id="close-modal-btn" aria-label="Tutup Modal" class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-charcoal flex items-center justify-center shadow-sm transition-transform hover:rotate-90">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+                <img id="modal-project-image" class="hidden absolute inset-0 w-full h-full object-contain p-2" alt="">
+                <div id="modal-icon-display" class="relative z-10 text-6xl sm:text-7xl drop-shadow-sm animate-float-slow"></div>
+            </div>
+
+            <!-- Konten Modal -->
+            <div class="p-6 sm:p-8 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span id="modal-category" class="px-3.5 py-1 rounded-full text-xs font-bold bg-blush text-charcoal">Kategori</span>
+                    <span id="modal-year" class="text-xs font-bold text-mutedText">2026</span>
+                </div>
+
+                <h3 id="modal-title" class="font-serif text-2xl font-bold text-charcoal">Judul Proyek</h3>
+                
+                <div id="modal-description" class="text-sm text-mutedText leading-relaxed space-y-3">
+                    Deskripsi lengkap proyek akan tampil di sini.
+                </div>
+
+                <!-- Tags Tools -->
+                <div class="pt-2">
+                    <p class="text-xs font-bold text-charcoal mb-2">Tools yang digunakan:</p>
+                    <div id="modal-tools" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <div class="pt-4 flex items-center justify-end gap-3 border-t border-blush/50">
+                    <button id="close-modal-footer" class="px-5 py-2.5 rounded-full bg-sage/70 hover:bg-sage text-charcoal text-xs font-bold transition-colors">
+                        Tutup Pratinjau
+                    </button>
+                    <a href="#kontak" id="modal-inquire-btn" class="px-5 py-2.5 rounded-full bg-charcoal text-cream hover:bg-charcoal/90 text-xs font-bold transition-colors inline-flex items-center gap-1.5">
+                        <span>Tanya Proyek Serupa</span>
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notifikasi Toast Lucu Saat Pesan Terkirim / Foto Diganti -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-500 pointer-events-none">
+        <div class="bg-white border-2 border-blushDark rounded-3xl px-5 py-4 shadow-[0_12px_30px_rgba(74,68,83,0.12)] flex items-center gap-3.5 max-w-sm">
+            <div id="toast-icon" class="w-11 h-11 rounded-2xl bg-blush flex items-center justify-center text-2xl flex-shrink-0 animate-bounce">
+                💌
+            </div>
+            <div>
+                <h4 id="toast-title" class="font-bold text-sm text-charcoal">Yeay! Pesan Terkirim ✨</h4>
+                <p id="toast-text" class="text-xs text-mutedText mt-0.5">Terima kasih sudah menyapa! Lidiya akan segera membalas pesanmu.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Inisialisasi ikon Lucide
+        lucide.createIcons();
+
+        // Data 3 Proyek Portofolio Pilihan (Desain Grafis & Photography)
+        const projectsData = [
+            {
+                id: 1,
+                title: "Desain Promosi Produk Healthy Snack — Crunchy Bites",
+                category: "Desain Grafis",
+                year: "2026",
+                icon: "🍵",
+                bgClass: "bg-sage",
+                image: "crunchy-bites-promo.png",
+                shortDesc: "Desain promosi produk healthy snack Crunchy Bites dengan visual produk dan efek splash yang dinamis.",
+                role: "Desainer Grafis / Content Creator",
+                visualNotes: [
+                    "Menggunakan teknik manipulasi foto dengan cipratan susu/jus stroberi segar (splash effect) untuk memberikan kesan lezat dan dinamis.",
+                    "Penataan tata letak (layout) terbagi menjadi dua sisi (kiri untuk informasi poin keunggulan & branding, kanan untuk visual produk yang menonjol).",
+                    "Pemilihan tipografi tebal (bold) dan bersih guna mempertegas nama merek (Crunchy Bites)."
+                ],
+                tools: ["Manipulasi Foto", "Desain Layout", "Branding Produk", "Content Creation"]
+            },
+            {
+                id: 2,
+                title: "Promosi & Fotografi Produk Crunchy Bites",
+                category: "Photography",
+                year: "2026",
+                icon: "📸",
+                bgClass: "bg-blush",
+                image: "crunchy-bites-photography.jpeg",
+                shortDesc: "Promosi dan fotografi produk Crunchy Bites dengan fokus pada kemasan, model, dan arahan visual produk.",
+                role: "Fotografer / Pengarah Gaya / Content Creator",
+                visualNotes: [
+                    "Fokus pada visualisasi produk kemasan pouch agar terlihat jelas dan menarik perhatian audiens.",
+                    "Komposisi pose tangan model yang mengarah ke produk untuk mengarahkan pandangan mata audiens (visual cue).",
+                    "Penggunaan latar belakang studio netral untuk menjaga fokus penuh pada produk dan model."
+                ],
+                tools: ["Fotografi Produk", "Pengarah Gaya", "Komposisi Visual", "Content Creation"]
+            },
+            {
+                id: 3,
+                title: "Desain Price List & Katalog Produk Aksesori",
+                category: "Desain Grafis",
+                year: "2025",
+                icon: "🎀",
+                bgClass: "bg-lavender",
+                image: "price-list-aksesori.png",
+                shortDesc: "Desain price list dan katalog produk aksesori dengan informasi harga yang rapi serta visual produk yang menarik.",
+                role: "Desainer Grafis / Pembuat Konten Promosi",
+                visualNotes: [
+                    "Penyusunan informasi harga yang rapi dan terbagi menjadi beberapa kategori (varian bentuk frame dan aksesori tambahan).",
+                    "Penggunaan visual pendukung berupa contoh produk asli dan ikon penjelas untuk memudahkan pemahaman pembeli.",
+                    "Pemilihan tipografi dan warna latar belakang yang menonjolkan kesan produk yang kreatif dan ramah konsumen."
+                ],
+                tools: ["Desain Katalog", "Price List", "Layout & Tipografi", "Konten Promosi"]
+            }
+        ];
+
+        // Render Kartu Proyek ke dalam Grid dengan Dukungan Filter
+        const projectsGrid = document.getElementById('projects-grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        function renderProjects(filterCategory = 'Semua') {
+            projectsGrid.innerHTML = '';
+            const filteredProjects = filterCategory === 'Semua'
+                ? projectsData
+                : projectsData.filter(project => project.category === filterCategory);
+
+            filteredProjects.forEach(project => {
+                const card = document.createElement('article');
+                card.className = "group bg-white/85 backdrop-blur-sm border border-white rounded-3xl p-5 shadow-[0_10px_30px_rgba(74,68,83,0.04)] hover:shadow-[0_18px_40px_rgba(249,168,212,0.25)] transition-all duration-300 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-between";
+                card.innerHTML = `
+                    <div>
+                        <div class="${project.bgClass} h-44 rounded-2xl flex items-center justify-center relative overflow-hidden mb-5">
+                            ${project.image
+                                ? `<img src="${project.image}" alt="${project.title}" class="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105">`
+                                : `<span class="text-5xl group-hover:scale-115 group-hover:rotate-6 transition-transform duration-300 select-none">${project.icon}</span>`}
+                            <span class="absolute top-3 left-3 bg-white/90 backdrop-blur-xs px-3 py-1 rounded-full text-[11px] font-bold text-charcoal shadow-2xs">
+                                ${project.category}
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-charcoal group-hover:text-pink-500 transition-colors mb-2">
+                            ${project.title}
+                        </h3>
+                        <p class="text-xs sm:text-sm text-mutedText leading-relaxed mb-4">
+                            ${project.shortDesc}
+                        </p>
+                    </div>
+                    <div class="pt-3 border-t border-blush/40 flex items-center justify-end">
+                        <span class="inline-flex items-center gap-1 text-xs font-bold text-charcoal group-hover:translate-x-1 transition-transform">
+                            Lihat Detail <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-pink-400"></i>
+                        </span>
+                    </div>
+                `;
+                card.addEventListener('click', () => openModal(project));
+                projectsGrid.appendChild(card);
+            });
+
+            // Re-inisialisasi ikon Lucide untuk elemen dinamis
+            lucide.createIcons();
+        }
+
+        // Event Listener untuk Tombol Filter
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-charcoal', 'text-cream', 'shadow-xs');
+                    b.classList.add('bg-white/80', 'text-charcoal', 'border', 'border-blushDark/50');
+                });
+                btn.classList.remove('bg-white/80', 'border', 'border-blushDark/50');
+                btn.classList.add('bg-charcoal', 'text-cream', 'shadow-xs');
+
+                renderProjects(btn.dataset.filter);
+            });
+        });
+
+        // Tampilkan 3 karya saat halaman pertama kali dimuat
+        renderProjects('Semua');
+
+        // Fitur Upload / Ganti Foto Profil Secara Lokal di Browser
+        const profileUploadInput = document.getElementById('profile-upload');
+        const profilePhotoImg = document.getElementById('profile-photo');
+
+        profileUploadInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                profilePhotoImg.src = event.target.result;
+                showToast('📸', 'Foto Profil Diperbarui ✨', 'Foto profil Lidiya berhasil diganti dengan gambar pilihanmu!');
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Logika Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Tutup menu mobile saat link diklik
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Logika Modal Detail Proyek
+        const modal = document.getElementById('project-modal');
+        const modalCard = document.getElementById('modal-card');
+        const modalBanner = document.getElementById('modal-banner');
+        const modalIconDisplay = document.getElementById('modal-icon-display');
+        const modalProjectImage = document.getElementById('modal-project-image');
+        const modalCategory = document.getElementById('modal-category');
+        const modalYear = document.getElementById('modal-year');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDescription = document.getElementById('modal-description');
+        const modalTools = document.getElementById('modal-tools');
+
+        function openModal(project) {
+            modalBanner.className = `h-48 sm:h-56 w-full flex items-center justify-center relative p-6 ${project.image ? 'bg-white' : project.bgClass}`;
+            modalIconDisplay.classList.toggle('hidden', Boolean(project.image));
+            modalProjectImage.classList.toggle('hidden', !project.image);
+            if (project.image) {
+                modalProjectImage.src = project.image;
+                modalProjectImage.alt = project.title;
+            } else {
+                modalIconDisplay.textContent = project.icon;
+            }
+            modalCategory.textContent = project.category;
+            modalYear.textContent = project.year;
+            modalTitle.textContent = project.title;
+            modalDescription.replaceChildren();
+            if (project.role && project.visualNotes) {
+                const role = document.createElement('p');
+                const roleLabel = document.createElement('strong');
+                roleLabel.className = 'text-charcoal';
+                roleLabel.textContent = 'Peran: ';
+                role.append(roleLabel, document.createTextNode(project.role));
+                modalDescription.appendChild(role);
+
+                const notesHeading = document.createElement('p');
+                notesHeading.className = 'font-bold text-charcoal';
+                notesHeading.textContent = 'Keterangan Visual:';
+                modalDescription.appendChild(notesHeading);
+
+                const notesList = document.createElement('ul');
+                notesList.className = 'list-disc pl-5 space-y-2';
+                project.visualNotes.forEach(note => {
+                    const item = document.createElement('li');
+                    item.textContent = note;
+                    notesList.appendChild(item);
+                });
+                modalDescription.appendChild(notesList);
+            } else {
+                modalDescription.textContent = project.fullDesc;
+            }
+
+            modalTools.innerHTML = '';
+            project.tools.forEach(tool => {
+                const badge = document.createElement('span');
+                badge.className = 'px-3 py-1 rounded-full bg-white border border-blushDark/50 text-xs font-bold text-charcoal';
+                badge.textContent = tool;
+                modalTools.appendChild(badge);
+            });
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modalCard.classList.remove('scale-95', 'opacity-0');
+                modalCard.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            modalCard.classList.remove('scale-100', 'opacity-100');
+            modalCard.classList.add('scale-95', 'opacity-0');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 200);
+        }
+
+        document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+        document.getElementById('close-modal-footer').addEventListener('click', closeModal);
+        document.getElementById('modal-inquire-btn').addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Fungsi Helper Notifikasi Toast
+        const toast = document.getElementById('toast-notification');
+        const toastIcon = document.getElementById('toast-icon');
+        const toastTitle = document.getElementById('toast-title');
+        const toastText = document.getElementById('toast-text');
+        let toastTimeout;
+
+        function showToast(icon, title, message) {
+            clearTimeout(toastTimeout);
+            toastIcon.textContent = icon;
+            toastTitle.textContent = title;
+            toastText.textContent = message;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 4500);
+        }
+
+        // Logika Form Kontak & Toast Notifikasi
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const senderName = document.getElementById('sender-name').value.trim() || 'Teman';
+
+            showToast(
+                '💌',
+                'Yeay! Pesan Terkirim ✨',
+                `Makasih banyak, ${senderName}! Pesanmu sudah mendarat manis di kotak masuk Lidiya.`
+            );
+
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
